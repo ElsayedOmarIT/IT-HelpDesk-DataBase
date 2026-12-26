@@ -1,4 +1,4 @@
--- MySQL 8.4; all timestamps are UTC. Explicit identifiers make the demo reproducible.
+-- MySQL 8.4; all timestamps are UTC. Explicit identifiers ensure reproducible seed records.
 CREATE TABLE departments (
   department_id INT NOT NULL PRIMARY KEY,
   department_name VARCHAR(50) NOT NULL UNIQUE

@@ -1,37 +1,37 @@
 asset_tag,asset_type,model,asset_status,full_name,department_name
-NB-LT-001,Laptop,Demo Laptop A,Assigned,Avery Brooks,HR
-NB-LT-002,Laptop,Demo Laptop A,Assigned,Jordan Ellis,HR
-NB-LT-003,Laptop,Demo Laptop A,Assigned,Morgan Patel,HR
-NB-LT-004,Laptop,Demo Laptop A,Assigned,Casey Nguyen,HR
-NB-LT-005,Laptop,Demo Laptop A,Assigned,Taylor Reed,HR
-NB-LT-006,Laptop,Demo Laptop A,Assigned,Riley Chen,HR
-NB-LT-007,Laptop,Demo Laptop A,Assigned,Cameron Ortiz,Finance
-NB-LT-008,Laptop,Demo Laptop A,Assigned,Jamie Rivera,Finance
-NB-LT-009,Laptop,Demo Laptop A,Assigned,Drew Bennett,Finance
-NB-LT-010,Laptop,Demo Laptop A,Assigned,Quinn Park,Finance
-NB-LT-011,Laptop,Demo Laptop A,Assigned,Skyler Hayes,Finance
-NB-LT-012,Laptop,Demo Laptop A,Assigned,Alex Morgan,Finance
-NB-LT-013,Laptop,Demo Laptop A,Assigned,Samira Khan,IT
-NB-LT-014,Laptop,Demo Laptop A,Assigned,Elliot James,IT
-NB-LT-015,Laptop,Demo Laptop A,Assigned,Rowan Kim,IT
-NB-LT-016,Laptop,Demo Laptop A,Assigned,Sydney Cole,IT
-NB-LT-017,Laptop,Demo Laptop A,Assigned,Parker Lewis,IT
-NB-LT-018,Laptop,Demo Laptop A,Assigned,Reese Martin,IT
-NB-LT-019,Laptop,Demo Laptop A,Assigned,Blair Wilson,Operations
-NB-LT-020,Laptop,Demo Laptop A,Assigned,Jules Robinson,Operations
-NB-LT-021,Laptop,Demo Laptop A,Assigned,Dakota Lee,Operations
-NB-LT-022,Laptop,Demo Laptop A,Assigned,Finley Adams,Operations
-NB-LT-023,Laptop,Demo Laptop A,Assigned,Emerson Scott,Operations
-NB-LT-024,Laptop,Demo Laptop A,Assigned,Harper Diaz,Operations
-NB-MN-025,Monitor,Demo Monitor B,Assigned,Avery Brooks,HR
-NB-MN-026,Monitor,Demo Monitor B,Assigned,Jordan Ellis,HR
-NB-MN-027,Monitor,Demo Monitor B,Assigned,Morgan Patel,HR
-NB-MN-028,Monitor,Demo Monitor B,Assigned,Casey Nguyen,HR
-NB-MN-029,Monitor,Demo Monitor B,Assigned,Taylor Reed,HR
-NB-MN-030,Monitor,Demo Monitor B,Assigned,Riley Chen,HR
-NB-MN-031,Monitor,Demo Monitor B,Assigned,Cameron Ortiz,Finance
-NB-MN-032,Monitor,Demo Monitor B,Assigned,Jamie Rivera,Finance
-NB-MN-033,Monitor,Demo Monitor B,Spare,,
-NB-MN-034,Monitor,Demo Monitor B,Spare,,
-NB-MN-035,Monitor,Demo Monitor B,Repair,,
-NB-MN-036,Monitor,Demo Monitor B,Repair,,
+NB-LT-001,Laptop,Dell Latitude 5440,Assigned,Avery Brooks,HR
+NB-LT-002,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Jordan Ellis,HR
+NB-LT-003,Laptop,HP EliteBook 840 G10,Assigned,Morgan Patel,HR
+NB-LT-004,Laptop,Dell Latitude 5440,Assigned,Casey Nguyen,HR
+NB-LT-005,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Taylor Reed,HR
+NB-LT-006,Laptop,HP EliteBook 840 G10,Assigned,Riley Chen,HR
+NB-LT-007,Laptop,Dell Latitude 5440,Assigned,Cameron Ortiz,Finance
+NB-LT-008,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Jamie Rivera,Finance
+NB-LT-009,Laptop,HP EliteBook 840 G10,Assigned,Drew Bennett,Finance
+NB-LT-010,Laptop,Dell Latitude 5440,Assigned,Quinn Park,Finance
+NB-LT-011,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Skyler Hayes,Finance
+NB-LT-012,Laptop,HP EliteBook 840 G10,Assigned,Alex Morgan,Finance
+NB-LT-013,Laptop,Dell Latitude 5440,Assigned,Samira Khan,IT
+NB-LT-014,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Elliot James,IT
+NB-LT-015,Laptop,HP EliteBook 840 G10,Assigned,Rowan Kim,IT
+NB-LT-016,Laptop,Dell Latitude 5440,Assigned,Sydney Cole,IT
+NB-LT-017,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Parker Lewis,IT
+NB-LT-018,Laptop,HP EliteBook 840 G10,Assigned,Reese Martin,IT
+NB-LT-019,Laptop,Dell Latitude 5440,Assigned,Blair Wilson,Operations
+NB-LT-020,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Jules Robinson,Operations
+NB-LT-021,Laptop,HP EliteBook 840 G10,Assigned,Dakota Lee,Operations
+NB-LT-022,Laptop,Dell Latitude 5440,Assigned,Finley Adams,Operations
+NB-LT-023,Laptop,Lenovo ThinkPad T14 Gen 4,Assigned,Emerson Scott,Operations
+NB-LT-024,Laptop,HP EliteBook 840 G10,Assigned,Harper Diaz,Operations
+NB-MN-025,Monitor,Dell P2422H,Assigned,Avery Brooks,HR
+NB-MN-026,Monitor,HP E24 G5,Assigned,Jordan Ellis,HR
+NB-MN-027,Monitor,Lenovo ThinkVision T24i-30,Assigned,Morgan Patel,HR
+NB-MN-028,Monitor,Dell P2422H,Assigned,Casey Nguyen,HR
+NB-MN-029,Monitor,HP E24 G5,Assigned,Taylor Reed,HR
+NB-MN-030,Monitor,Lenovo ThinkVision T24i-30,Assigned,Riley Chen,HR
+NB-MN-031,Monitor,Dell P2422H,Assigned,Cameron Ortiz,Finance
+NB-MN-032,Monitor,HP E24 G5,Assigned,Jamie Rivera,Finance
+NB-MN-033,Monitor,Lenovo ThinkVision T24i-30,Spare,,
+NB-MN-034,Monitor,Dell P2422H,Spare,,
+NB-MN-035,Monitor,HP E24 G5,Repair,,
+NB-MN-036,Monitor,Lenovo ThinkVision T24i-30,Repair,,
