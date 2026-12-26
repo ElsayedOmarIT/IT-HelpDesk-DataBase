@@ -1,0 +1,59 @@
+ticket_id,subject,priority_name,technician,elapsed_minutes,target_minutes,minutes_overdue
+1,Password reset requested,High,,32400,240,32160
+2,Intermittent network connection,Medium,Elliot James,32160,720,31440
+5,Printer queue stuck,Medium,Elliot James,31440,720,30720
+10,Printer queue stuck,High,Samira Khan,30240,240,30000
+6,Password reset requested,Low,Rowan Kim,31200,1440,29760
+13,Laptop performance issue,High,Samira Khan,29520,240,29280
+9,Application launch failure,Low,,30480,1440,29040
+14,Application launch failure,Medium,Elliot James,29280,720,28560
+17,Intermittent network connection,Medium,,28560,720,27840
+22,Intermittent network connection,High,Samira Khan,27360,240,27120
+18,Laptop performance issue,Low,Rowan Kim,28320,1440,26880
+25,Printer queue stuck,High,,26640,240,26400
+21,Password reset requested,Low,Rowan Kim,27600,1440,26160
+26,Password reset requested,Medium,Elliot James,26400,720,25680
+29,Application launch failure,Medium,Elliot James,25680,720,24960
+34,Application launch failure,High,Samira Khan,24480,240,24240
+30,Printer queue stuck,Low,Rowan Kim,25440,1440,24000
+37,Intermittent network connection,High,Samira Khan,23760,240,23520
+33,Laptop performance issue,Low,,24720,1440,23280
+38,Laptop performance issue,Medium,Elliot James,23520,720,22800
+41,Password reset requested,Medium,,22800,720,22080
+46,Password reset requested,High,Samira Khan,21600,240,21360
+42,Intermittent network connection,Low,Rowan Kim,22560,1440,21120
+49,Application launch failure,High,,20880,240,20640
+45,Printer queue stuck,Low,Rowan Kim,21840,1440,20400
+50,Printer queue stuck,Medium,Elliot James,20640,720,19920
+53,Laptop performance issue,Medium,Elliot James,19920,720,19200
+58,Laptop performance issue,High,Samira Khan,18720,240,18480
+54,Application launch failure,Low,Rowan Kim,19680,1440,18240
+61,Password reset requested,High,Samira Khan,18000,240,17760
+57,Intermittent network connection,Low,,18960,1440,17520
+62,Intermittent network connection,Medium,Elliot James,17760,720,17040
+65,Printer queue stuck,Medium,,17040,720,16320
+70,Printer queue stuck,High,Samira Khan,15840,240,15600
+66,Password reset requested,Low,Rowan Kim,16800,1440,15360
+73,Laptop performance issue,High,,15120,240,14880
+69,Application launch failure,Low,Rowan Kim,16080,1440,14640
+74,Application launch failure,Medium,Elliot James,14880,720,14160
+77,Intermittent network connection,Medium,Elliot James,14160,720,13440
+82,Intermittent network connection,High,Samira Khan,12960,240,12720
+78,Laptop performance issue,Low,Rowan Kim,13920,1440,12480
+85,Printer queue stuck,High,Samira Khan,12240,240,12000
+81,Password reset requested,Low,,13200,1440,11760
+86,Password reset requested,Medium,Elliot James,12000,720,11280
+89,Application launch failure,Medium,,11280,720,10560
+94,Application launch failure,High,Samira Khan,10080,240,9840
+90,Printer queue stuck,Low,Rowan Kim,11040,1440,9600
+97,Intermittent network connection,High,,9360,240,9120
+93,Laptop performance issue,Low,Rowan Kim,10320,1440,8880
+98,Laptop performance issue,Medium,Elliot James,9120,720,8400
+101,Password reset requested,Medium,Elliot James,8400,720,7680
+106,Password reset requested,High,Samira Khan,7200,240,6960
+102,Intermittent network connection,Low,Rowan Kim,8160,1440,6720
+109,Application launch failure,High,Samira Khan,6480,240,6240
+105,Printer queue stuck,Low,,7440,1440,6000
+110,Printer queue stuck,Medium,Elliot James,6240,720,5520
+113,Laptop performance issue,Medium,,5520,720,4800
+114,Application launch failure,Low,Rowan Kim,5280,1440,3840

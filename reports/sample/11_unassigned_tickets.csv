@@ -1,0 +1,16 @@
+ticket_id,subject,created_at,priority_name
+1,Password reset requested,2026-01-01 00:00:00,High
+9,Application launch failure,2026-01-02 08:00:00,Low
+17,Intermittent network connection,2026-01-03 16:00:00,Medium
+25,Printer queue stuck,2026-01-05 00:00:00,High
+33,Laptop performance issue,2026-01-06 08:00:00,Low
+41,Password reset requested,2026-01-07 16:00:00,Medium
+49,Application launch failure,2026-01-09 00:00:00,High
+57,Intermittent network connection,2026-01-10 08:00:00,Low
+65,Printer queue stuck,2026-01-11 16:00:00,Medium
+73,Laptop performance issue,2026-01-13 00:00:00,High
+81,Password reset requested,2026-01-14 08:00:00,Low
+89,Application launch failure,2026-01-15 16:00:00,Medium
+97,Intermittent network connection,2026-01-17 00:00:00,High
+105,Printer queue stuck,2026-01-18 08:00:00,Low
+113,Laptop performance issue,2026-01-19 16:00:00,Medium

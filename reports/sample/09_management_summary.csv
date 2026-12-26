@@ -1,0 +1,2 @@
+total_tickets,unresolved,completed,average_resolution_hours,overdue,completed_sla_breaches,completed_sla_met_pct
+120,60,60,13.33,58,20,66.67

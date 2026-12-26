@@ -1,0 +1,21 @@
+ticket_id,category_name,elapsed_minutes
+3,Hardware,1800
+12,Networking,1800
+15,Printing,1800
+24,Software,1800
+27,Networking,1800
+36,Account access,1800
+39,Software,1800
+48,Hardware,1800
+51,Account access,1800
+60,Printing,1800
+63,Hardware,1800
+72,Networking,1800
+75,Printing,1800
+84,Software,1800
+87,Networking,1800
+96,Account access,1800
+99,Software,1800
+108,Hardware,1800
+111,Account access,1800
+120,Printing,1800

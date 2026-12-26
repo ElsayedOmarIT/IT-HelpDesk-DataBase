@@ -1,0 +1,61 @@
+ticket_id,subject,requester,department_name,priority_name,status_name,technician,elapsed_minutes
+1,Password reset requested,Avery Brooks,HR,High,Open,,32400
+2,Intermittent network connection,Jordan Ellis,HR,Medium,In Progress,Elliot James,32160
+5,Printer queue stuck,Taylor Reed,HR,Medium,Open,Elliot James,31440
+6,Password reset requested,Riley Chen,HR,Low,In Progress,Rowan Kim,31200
+9,Application launch failure,Drew Bennett,Finance,Low,Open,,30480
+10,Printer queue stuck,Quinn Park,Finance,High,In Progress,Samira Khan,30240
+13,Laptop performance issue,Samira Khan,IT,High,Open,Samira Khan,29520
+14,Application launch failure,Elliot James,IT,Medium,In Progress,Elliot James,29280
+17,Intermittent network connection,Parker Lewis,IT,Medium,Open,,28560
+18,Laptop performance issue,Reese Martin,IT,Low,In Progress,Rowan Kim,28320
+21,Password reset requested,Dakota Lee,Operations,Low,Open,Rowan Kim,27600
+22,Intermittent network connection,Finley Adams,Operations,High,In Progress,Samira Khan,27360
+25,Printer queue stuck,Avery Brooks,HR,High,Open,,26640
+26,Password reset requested,Jordan Ellis,HR,Medium,In Progress,Elliot James,26400
+29,Application launch failure,Taylor Reed,HR,Medium,Open,Elliot James,25680
+30,Printer queue stuck,Riley Chen,HR,Low,In Progress,Rowan Kim,25440
+33,Laptop performance issue,Drew Bennett,Finance,Low,Open,,24720
+34,Application launch failure,Quinn Park,Finance,High,In Progress,Samira Khan,24480
+37,Intermittent network connection,Samira Khan,IT,High,Open,Samira Khan,23760
+38,Laptop performance issue,Elliot James,IT,Medium,In Progress,Elliot James,23520
+41,Password reset requested,Parker Lewis,IT,Medium,Open,,22800
+42,Intermittent network connection,Reese Martin,IT,Low,In Progress,Rowan Kim,22560
+45,Printer queue stuck,Dakota Lee,Operations,Low,Open,Rowan Kim,21840
+46,Password reset requested,Finley Adams,Operations,High,In Progress,Samira Khan,21600
+49,Application launch failure,Avery Brooks,HR,High,Open,,20880
+50,Printer queue stuck,Jordan Ellis,HR,Medium,In Progress,Elliot James,20640
+53,Laptop performance issue,Taylor Reed,HR,Medium,Open,Elliot James,19920
+54,Application launch failure,Riley Chen,HR,Low,In Progress,Rowan Kim,19680
+57,Intermittent network connection,Drew Bennett,Finance,Low,Open,,18960
+58,Laptop performance issue,Quinn Park,Finance,High,In Progress,Samira Khan,18720
+61,Password reset requested,Samira Khan,IT,High,Open,Samira Khan,18000
+62,Intermittent network connection,Elliot James,IT,Medium,In Progress,Elliot James,17760
+65,Printer queue stuck,Parker Lewis,IT,Medium,Open,,17040
+66,Password reset requested,Reese Martin,IT,Low,In Progress,Rowan Kim,16800
+69,Application launch failure,Dakota Lee,Operations,Low,Open,Rowan Kim,16080
+70,Printer queue stuck,Finley Adams,Operations,High,In Progress,Samira Khan,15840
+73,Laptop performance issue,Avery Brooks,HR,High,Open,,15120
+74,Application launch failure,Jordan Ellis,HR,Medium,In Progress,Elliot James,14880
+77,Intermittent network connection,Taylor Reed,HR,Medium,Open,Elliot James,14160
+78,Laptop performance issue,Riley Chen,HR,Low,In Progress,Rowan Kim,13920
+81,Password reset requested,Drew Bennett,Finance,Low,Open,,13200
+82,Intermittent network connection,Quinn Park,Finance,High,In Progress,Samira Khan,12960
+85,Printer queue stuck,Samira Khan,IT,High,Open,Samira Khan,12240
+86,Password reset requested,Elliot James,IT,Medium,In Progress,Elliot James,12000
+89,Application launch failure,Parker Lewis,IT,Medium,Open,,11280
+90,Printer queue stuck,Reese Martin,IT,Low,In Progress,Rowan Kim,11040
+93,Laptop performance issue,Dakota Lee,Operations,Low,Open,Rowan Kim,10320
+94,Application launch failure,Finley Adams,Operations,High,In Progress,Samira Khan,10080
+97,Intermittent network connection,Avery Brooks,HR,High,Open,,9360
+98,Laptop performance issue,Jordan Ellis,HR,Medium,In Progress,Elliot James,9120
+101,Password reset requested,Taylor Reed,HR,Medium,Open,Elliot James,8400
+102,Intermittent network connection,Riley Chen,HR,Low,In Progress,Rowan Kim,8160
+105,Printer queue stuck,Drew Bennett,Finance,Low,Open,,7440
+106,Password reset requested,Quinn Park,Finance,High,In Progress,Samira Khan,7200
+109,Application launch failure,Samira Khan,IT,High,Open,Samira Khan,6480
+110,Printer queue stuck,Elliot James,IT,Medium,In Progress,Elliot James,6240
+113,Laptop performance issue,Parker Lewis,IT,Medium,Open,,5520
+114,Application launch failure,Reese Martin,IT,Low,In Progress,Rowan Kim,5280
+117,Intermittent network connection,Dakota Lee,Operations,Low,Open,Rowan Kim,60
+118,Laptop performance issue,Finley Adams,Operations,High,In Progress,Samira Khan,60

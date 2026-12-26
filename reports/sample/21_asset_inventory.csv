@@ -1,0 +1,5 @@
+asset_type,asset_status,asset_count
+Laptop,Assigned,24
+Monitor,Assigned,8
+Monitor,Repair,2
+Monitor,Spare,2

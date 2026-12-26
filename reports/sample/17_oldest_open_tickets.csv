@@ -1,0 +1,11 @@
+ticket_id,subject,elapsed_minutes,status_name
+1,Password reset requested,32400,Open
+2,Intermittent network connection,32160,In Progress
+5,Printer queue stuck,31440,Open
+6,Password reset requested,31200,In Progress
+9,Application launch failure,30480,Open
+10,Printer queue stuck,30240,In Progress
+13,Laptop performance issue,29520,Open
+14,Application launch failure,29280,In Progress
+17,Intermittent network connection,28560,Open
+18,Laptop performance issue,28320,In Progress

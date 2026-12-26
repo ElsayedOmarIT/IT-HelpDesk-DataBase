@@ -1,0 +1,29 @@
+name: Database validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  portable-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+  mysql-integration:
+    runs-on: ubuntu-latest
+    env:
+      MYSQL_ROOT_PASSWORD: ci-root-demo-only
+      MYSQL_PASSWORD: ci-user-demo-only
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: docker compose up -d --wait
+      - run: python scripts/mysql_test.py
+      - if: failure()
+        run: docker compose logs db
+      - if: always()
+        run: docker compose down -v

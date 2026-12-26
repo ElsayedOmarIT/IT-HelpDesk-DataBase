@@ -1,0 +1,28 @@
+digraph helpdesk {
+  graph [rankdir=LR, bgcolor="white", pad=0.25, nodesep=0.35, ranksep=0.75, fontname="Helvetica", label="IT help desk | relational schema", labelloc=t, fontsize=19];
+  node [shape=record style=filled fillcolor="#eff5fa" color="#52708a" fontname="Helvetica" fontsize=11 margin="0.12,0.10"];
+  edge [color="#61768b" fontname="Helvetica" fontsize=10 arrowsize=0.65];
+  departments [label="{departments|PK department_id\ldepartment_name\l}"];
+  employees [label="{employees|PK employee_id\lFK department_id\lfull_name, email\l}"];
+  technicians [label="{technicians|PK technician_id\lFK employee_id (unique)\lsupport_tier\l}"];
+  equipment [label="{equipment|PK equipment_id\lFK assigned_employee_id (optional)\lasset_tag, asset_status\l}"];
+  priorities [label="{priorities|PK priority_id\lpriority_name\l}"];
+  sla [label="{service_level_agreements|PK/FK priority_id\lresolution_target_minutes\l}"];
+  categories [label="{issue_categories|PK category_id\lcategory_name\l}"];
+  statuses [label="{ticket_statuses|PK status_id\lstatus_name, is_terminal\l}"];
+  tickets [fillcolor="#d9ebf6" label="{tickets|PK ticket_id\lFK requester_id\lFK technician_id (optional)\lFK equipment_id (optional)\lFK category_id\lFK priority_id\lFK status_id\lcreated_at, subject\l}"];
+  resolution [label="{ticket_resolutions|PK/FK ticket_id\lresolved_at, resolution_notes\l}"];
+  context [label="{report_context|PK context_id\las_of_utc\l}"];
+  departments -> employees [label="1 : many"];
+  employees -> technicians [label="1 : 0..1"];
+  employees -> equipment [label="1 : many"];
+  employees -> tickets [label="1 : many"];
+  technicians -> tickets [label="1 : many"];
+  equipment -> tickets [label="1 : many"];
+  priorities -> sla [label="1 : 1"];
+  sla -> tickets [label="1 : many"];
+  categories -> tickets [label="1 : many"];
+  statuses -> tickets [label="1 : many"];
+  tickets -> resolution [label="1 : 0..1"];
+  context -> tickets [style=dashed label="report time (not FK)"];
+}
