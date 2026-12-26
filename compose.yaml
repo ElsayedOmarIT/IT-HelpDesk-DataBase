@@ -1,11 +1,11 @@
-name: it-helpdesk-demo
+name: it-helpdesk-db
 services:
   db:
     image: mysql:8.4
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
       MYSQL_DATABASE: helpdesk
-      MYSQL_USER: helpdesk_demo
+      MYSQL_USER: helpdesk_user
       MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
       TZ: UTC
     volumes:

@@ -14,8 +14,8 @@ jobs:
   mysql-integration:
     runs-on: ubuntu-latest
     env:
-      MYSQL_ROOT_PASSWORD: ci-root-demo-only
-      MYSQL_PASSWORD: ci-user-demo-only
+      MYSQL_ROOT_PASSWORD: ci-root-local-test
+      MYSQL_PASSWORD: ci-user-local-test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
